@@ -48,7 +48,7 @@ The interface is English by default and switches to Russian in one click.
 ### Option A — run from source (recommended for developers)
 
 ```bash
-git clone https://github.com/<your-name>/sufler-ai.git
+git clone https://github.com/vnvnshk-fullstck/sufler-ai.git
 cd sufler-ai
 ```
 
